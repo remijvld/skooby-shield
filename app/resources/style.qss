@@ -1,0 +1,363 @@
+/* ============================================================
+   Skooby Shield - Theme sombre
+   Palette : fond quasi-noir, accent bleu electrique (logo),
+   texte ivoire/argent, etats de risque (vert/orange/rouge).
+   ============================================================ */
+
+* {
+    font-family: "Segoe UI Variable", "Segoe UI", "Inter", sans-serif;
+    outline: none;
+}
+
+QWidget {
+    background-color: #0a0e16;
+    color: #e8edf5;
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #0a0e16;
+}
+
+/* ---------- Sidebar ---------- */
+#Sidebar {
+    background-color: #0d1220;
+    border-right: 1px solid #1a2236;
+}
+
+#SidebarLogo {
+    padding: 28px 20px 18px 20px;
+}
+
+#SidebarBrand {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f4f7fb;
+    letter-spacing: 0.5px;
+}
+
+#SidebarTag {
+    font-size: 10px;
+    color: #5b9fe8;
+    letter-spacing: 1.5px;
+}
+
+QPushButton#NavButton {
+    text-align: left;
+    padding: 11px 18px 11px 22px;
+    border: none;
+    border-radius: 0px;
+    background-color: transparent;
+    color: #9aa7bd;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton#NavButton:hover {
+    background-color: #131b2e;
+    color: #e8edf5;
+}
+
+QPushButton#NavButton:checked {
+    background-color: #131b2e;
+    color: #56b6ff;
+    border-left: 3px solid #2ea3ff;
+    font-weight: 600;
+}
+
+/* ---------- Top bar ---------- */
+#TopBar {
+    background-color: #0a0e16;
+    border-bottom: 1px solid #161e30;
+}
+
+#PageTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #f4f7fb;
+}
+
+#PageSubtitle {
+    font-size: 12px;
+    color: #6b7894;
+}
+
+/* ---------- Cards ---------- */
+.Card, #Card {
+    background-color: #111728;
+    border: 1px solid #1c2538;
+    border-radius: 12px;
+}
+
+#StatCardValue {
+    font-size: 28px;
+    font-weight: 700;
+    color: #f4f7fb;
+}
+
+#StatCardLabel {
+    font-size: 12px;
+    color: #7c89a3;
+    font-weight: 500;
+}
+
+/* ---------- Status banner ---------- */
+#StatusBannerProtected {
+    background-color: #0d2233;
+    border: 1px solid #1d5a8c;
+    border-radius: 14px;
+}
+
+#StatusBannerWarning {
+    background-color: #2b1f0d;
+    border: 1px solid #8c5a1d;
+    border-radius: 14px;
+}
+
+#StatusBannerDanger {
+    background-color: #2b0d12;
+    border: 1px solid #8c1d2e;
+    border-radius: 14px;
+}
+
+#StatusTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f4f7fb;
+}
+
+#StatusSubtitle {
+    font-size: 12.5px;
+    color: #9aa7bd;
+}
+
+/* ---------- Buttons ---------- */
+QPushButton#PrimaryButton {
+    background-color: #2ea3ff;
+    color: #06101c;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #56b6ff;
+}
+
+QPushButton#PrimaryButton:pressed {
+    background-color: #1c8ce0;
+}
+
+QPushButton#PrimaryButton:disabled {
+    background-color: #1c2538;
+    color: #5b6780;
+}
+
+QPushButton#SecondaryButton {
+    background-color: #161e30;
+    color: #e8edf5;
+    border: 1px solid #263049;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+QPushButton#SecondaryButton:hover {
+    background-color: #1c2538;
+    border-color: #2ea3ff;
+}
+
+QPushButton#DangerButton {
+    background-color: #3a121a;
+    color: #ff8a96;
+    border: 1px solid #6e1f2c;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+QPushButton#DangerButton:hover {
+    background-color: #4d1722;
+}
+
+QPushButton#GhostButton {
+    background-color: transparent;
+    color: #7c89a3;
+    border: none;
+    padding: 6px 10px;
+}
+
+QPushButton#GhostButton:hover {
+    color: #2ea3ff;
+}
+
+/* ---------- Action tiles (dashboard) ---------- */
+QPushButton#ActionTile {
+    background-color: #111728;
+    border: 1px solid #1c2538;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+    color: #e8edf5;
+    font-weight: 600;
+    font-size: 13.5px;
+}
+
+QPushButton#ActionTile:hover {
+    border-color: #2ea3ff;
+    background-color: #131b2e;
+}
+
+/* ---------- Inputs ---------- */
+QLineEdit, QComboBox, QListWidget, QTableWidget {
+    background-color: #0d1220;
+    border: 1px solid #1c2538;
+    border-radius: 8px;
+    padding: 7px 10px;
+    color: #e8edf5;
+    selection-background-color: #1d5a8c;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border-color: #2ea3ff;
+}
+
+QTableWidget {
+    gridline-color: #1c2538;
+    padding: 0px;
+}
+
+QHeaderView::section {
+    background-color: #0d1220;
+    color: #7c89a3;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #1c2538;
+    font-weight: 600;
+    font-size: 11.5px;
+    text-transform: uppercase;
+}
+
+QTableWidget::item {
+    padding: 6px;
+    border-bottom: 1px solid #161e30;
+}
+
+QTableWidget::item:selected {
+    background-color: #131b2e;
+    color: #56b6ff;
+}
+
+/* ---------- Progress bar ---------- */
+QProgressBar {
+    background-color: #0d1220;
+    border: 1px solid #1c2538;
+    border-radius: 8px;
+    text-align: center;
+    color: #e8edf5;
+    height: 18px;
+}
+
+QProgressBar::chunk {
+    background-color: #2ea3ff;
+    border-radius: 7px;
+}
+
+/* ---------- Checkbox / toggle ---------- */
+QCheckBox {
+    spacing: 10px;
+    color: #e8edf5;
+    font-size: 13px;
+}
+
+QCheckBox::indicator {
+    width: 36px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: #1c2538;
+    border: 1px solid #263049;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #2ea3ff;
+    border: 1px solid #2ea3ff;
+}
+
+/* ---------- Scrollbar ---------- */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #1c2538;
+    border-radius: 5px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #263049;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* ---------- Labels ---------- */
+#SectionLabel {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f4f7fb;
+}
+
+#MutedLabel {
+    color: #7c89a3;
+    font-size: 12px;
+}
+
+#MonoLabel {
+    font-family: "Cascadia Mono", "Consolas", monospace;
+    color: #9aa7bd;
+    font-size: 11.5px;
+}
+
+/* ---------- Badges (verdict) ---------- */
+#BadgeSafe {
+    background-color: #0d2b1a;
+    color: #4ee08a;
+    border: 1px solid #1d5a3a;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-weight: 600;
+    font-size: 11.5px;
+}
+
+#BadgeSuspect {
+    background-color: #2b220d;
+    color: #f0b94e;
+    border: 1px solid #6e571d;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-weight: 600;
+    font-size: 11.5px;
+}
+
+#BadgeDanger {
+    background-color: #2b0d12;
+    color: #ff6b7d;
+    border: 1px solid #6e1d2c;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-weight: 600;
+    font-size: 11.5px;
+}
+
+QToolTip {
+    background-color: #161e30;
+    color: #e8edf5;
+    border: 1px solid #263049;
+    padding: 6px;
+}

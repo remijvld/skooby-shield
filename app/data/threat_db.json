@@ -1,0 +1,26 @@
+{
+  "last_update": "2026-06-22",
+  "signatures": [
+    {
+      "name": "EICAR-Test-File",
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "danger_level": "faible",
+      "description": "Fichier de test standard de l'industrie (EICAR). Ne contient aucun code malveillant : il sert uniquement a verifier que la detection antivirus fonctionne.",
+      "category": "fichier_test"
+    },
+    {
+      "name": "Generic.Ransomware.Marker",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000aaaa",
+      "danger_level": "critique",
+      "description": "Exemple de signature generique pour demonstration. Remplacez par de vraies signatures issues d'un flux de threat intelligence.",
+      "category": "exemple"
+    },
+    {
+      "name": "Generic.Trojan.Sample",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111bbbb",
+      "danger_level": "eleve",
+      "description": "Exemple de signature generique pour demonstration.",
+      "category": "exemple"
+    }
+  ]
+}
